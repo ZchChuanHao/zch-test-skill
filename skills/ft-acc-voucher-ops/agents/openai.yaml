@@ -1,0 +1,4 @@
+interface:
+  display_name: "FT Acc Voucher Ops"
+  short_description: "Diagnose voucher posting and accounting failures"
+  default_prompt: "Use $ft-acc-voucher-ops to diagnose voucher posting failures and summarize the handling advice."
